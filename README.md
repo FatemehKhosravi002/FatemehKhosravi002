@@ -3,16 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/fatemeh-khosravi-a08732274"><kbd>&nbsp;A · LinkedIn&nbsp;</kbd></a>
-  &nbsp;
-  <a href="mailto:fatemehkhosravi.002@gmail.com"><kbd>&nbsp;B · Email&nbsp;</kbd></a>
-  &nbsp;
-  <a href="https://github.com/FatemehKhosravi002?tab=repositories"><kbd>&nbsp;START · Projects&nbsp;</kbd></a>
+  <a href="https://linkedin.com/in/fatemeh-khosravi-a08732274">LinkedIn</a> ·
+  <a href="mailto:fatemehkhosravi.002@gmail.com">Email</a> ·
+  <a href="https://github.com/FatemehKhosravi002?tab=repositories">Projects</a>
 </p>
 
 ### 🎮 My worlds at Fararo
 
-I'm the only front-end developer at Fararo, responsible for the front end of 8 sites and apps.
+I work on the front end of 8 sites and apps at Fararo.
 
 | Product | What it is | Site |
 |---|---|---|

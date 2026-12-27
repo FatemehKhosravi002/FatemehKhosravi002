@@ -8,6 +8,11 @@
   <a href="https://github.com/FatemehKhosravi002?tab=repositories">Projects</a>
 </p>
 
+<p align="center">
+  <em>"Any sufficiently advanced technology is indistinguishable from magic."</em><br>
+  <sub>Arthur C. Clarke</sub>
+</p>
+
 ### 🎮 My worlds at Fararo
 
 I work on the front end of 8 sites and apps at Fararo.

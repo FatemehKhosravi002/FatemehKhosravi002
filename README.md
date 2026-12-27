@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./console-v3.svg" width="800" alt="Fatemeh (Bahar) Khosravi, Player 002, front-end developer at Fararo. JavaScript, TypeScript, React, Next.js, Tailwind CSS, AG Grid, Python, Django.">
+  <img src="./console-v3.svg" width="800" alt="Fatemeh (Bahar) Khosravi, Player 002, software engineer at Fararo. JavaScript, TypeScript, React, Next.js, Tailwind CSS, AG Grid, Python, Django.">
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ### 🎮 My worlds at Fararo
 
-I work on the front end of 8 sites and apps at Fararo.
+I build software for 8 sites and apps at Fararo.
 
 | Product | What it is | Site |
 |---|---|---|

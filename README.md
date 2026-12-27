@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./console.svg" width="800" alt="Fatemeh Khosravi, Player 002, front-end developer at Fararo. React, JavaScript, Tailwind, AG Grid, Python, Django.">
+  <img src="./console.svg" width="800" alt="Fatemeh (Bahar) Khosravi, Player 002, front-end developer at Fararo. React, JavaScript, Tailwind, AG Grid, Python, Django.">
 </p>
 
 <p align="center">

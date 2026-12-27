@@ -59,13 +59,13 @@
     <text class="ink" x="204" y="120">&gt; PLAYER 002</text>
     <text class="big" x="204" y="170">Hi, I'm Fatemeh</text>
     <text class="big" x="204" y="208">(Bahar).</text>
-    <text class="ink" x="204" y="260">Front-end Developer</text>
-    <text class="ink" x="204" y="288">Turning code into pixels</text>
+    <text class="ink" x="204" y="260">Software Engineer</text>
+    <text class="ink" x="204" y="288">Turning ideas into software</text>
   </g>
   <g class="screen s2">
     <text class="ink" x="204" y="120">&gt; CURRENT QUEST</text>
     <text class="big" x="204" y="175">Fararo</text>
-    <text class="ink" x="204" y="220">Front-end Developer</text>
+    <text class="ink" x="204" y="220">Software Engineer</text>
     <text class="ink" x="204" y="248">At Fararo since Oct 2026</text>
   </g>
   <g class="screen s3">
